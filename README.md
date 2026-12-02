@@ -82,7 +82,7 @@ Para fins de comparação entre ferramentas, o mesmo experimento foi replicado v
 ## Parte 1: Dashboard de Expectativa de Vida (Power BI)
 Com base nos dados coletados do portal Our World in Data, foi elaborado um dashboard executivo contendo três visualizações interativas. O painel apresenta a evolução histórica da expectativa de vida global através de um gráfico de linha e compara o ranking dos países com as maiores e menores médias utilizando gráficos de barras, aplicando filtros de temporalidade para garantir a consistência estatística da análise.
 
-## [Arquivo da Atividade 8](https://github.com/anacarolineferreira07/Inform-tica-Aplicada-a-Log-stica-/tree/d55303bd79734879c9a09734d9c5b3a6fe093ba5/Atividade%208%20Regress%C3%A3o%20Linear%20Horas%20Estudas%20vs%20Nota%20de%20Prova%20Excel)]
+## [Arquivo da Atividade 8](https://github.com/anacarolineferreira07/Inform-tica-Aplicada-a-Log-stica-/tree/d55303bd79734879c9a09734d9c5b3a6fe093ba5/Atividade%208%20Regress%C3%A3o%20Linear%20Horas%20Estudas%20vs%20Nota%20de%20Prova%20Excel)
 
 <img width="1325" height="742" alt="image" src="https://github.com/user-attachments/assets/840ad37d-baf1-4001-9cda-86c353f05ac2" />
 
